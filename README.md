@@ -1,5 +1,7 @@
 # Assistente de vendas
 
+> **Aplicação online:** [https://mvneves-dev.github.io/assistente-de-vendas-com-i-a/](https://mvneves-dev.github.io/assistente-de-vendas-com-i-a/)
+
 **Uma mesa de vendas consultivas que orienta conversas com respostas aprovadas, registra compromissos e prepara follow-ups revisáveis.**
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
